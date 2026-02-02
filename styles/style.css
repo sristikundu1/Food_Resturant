@@ -86,7 +86,7 @@ opacity: 0.7;
 
 #card-box{
     background: rgba(255, 255, 255, 1);
-    padding: 157px 250px 250px;
+    padding: 108px 250px 108px;
 }
 
 .card-container{
@@ -184,7 +184,7 @@ text-align: center;
 
 #newsletter{
     display: flex;
-    max-height:440px ;
+    height: 380px;
 }
 
 .newletter-img{
@@ -193,6 +193,7 @@ text-align: center;
 
 .newletter-img img{
     width: 100%;
+    height: 100%;
 }
 
 .newsletter-content{
@@ -243,3 +244,19 @@ margin-bottom: 36px;
    width: 26px;
 height: 26px;
 }
+
+footer{
+    background-image: url("/assets/social-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 530px;
+}
+
+.footer-content{
+    width: 1056px;
+    text-align: center;
+    padding: 100px 60px 100px 60px;
+    margin: 0 auto;
+}
+
+
